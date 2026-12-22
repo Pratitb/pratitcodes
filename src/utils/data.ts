@@ -1,9 +1,9 @@
 import {
 	CustDash,
-	Social,
 	Crypto,
 	F1Valut,
 	ExpTrack,
+	ReduxPStore,
 } from './assets'
 import type { ProjectsType } from './types'
 
@@ -16,7 +16,14 @@ export const projectTypes = [
 
 export const projects: ProjectsType[] = [
 	{
-		name: 'expense tracker',
+		name: 'redux product store',
+		tech: ['react', 'redux'],
+		coverBg: ReduxPStore,
+		url: 'https://pratitb.github.io/redux-product-store/',
+		github: 'https://github.com/Pratitb/redux-product-store.git'
+	},
+	{
+		name: 'zustand expense tracker',
 		tech: ['react', 'zustand'],
 		coverBg: ExpTrack,
 		url: 'https://pratitb.github.io/expense-tracker/',
@@ -37,14 +44,6 @@ export const projects: ProjectsType[] = [
 		url: 'https://pratitb.github.io/crypto-dash/',
 		github: 'https://github.com/Pratitb/crypto-dash.git'
 	},
-
-	{
-		name: 'social media dashboard',
-		tech: ['react'],
-		coverBg: Social,
-		url: 'https://pratitb.github.io/social-media/',
-		github: 'https://github.com/Pratitb/social-media.git'
-	},
 	{
 		name: 'customer dashboard',
 		tech: ['react', 'API/Fetch',],
@@ -55,5 +54,5 @@ export const projects: ProjectsType[] = [
 
 ]
 
-export const platformDesc = `A platform where I try and showcase a few projects covering the technologies and concepts I work with. `
-export const platformDescExt = `Apart from a few, all projects are built using React, TypeScript, JavaScript & Tailwind.`
+export const platformDesc = `On the road from a Frontend Developer to a Junior Full Stack Developer (MERN).`
+export const platformDescExt = `Here I show projects using React, TypeScript, Zustand, Redux, APIs.`
