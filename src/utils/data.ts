@@ -4,6 +4,7 @@ import {
 	F1Valut,
 	ExpTrack,
 	ReduxPStore,
+	ZBookmark,
 } from './assets'
 import type { ProjectsType } from './types'
 
@@ -15,6 +16,13 @@ export const projectTypes = [
 ]
 
 export const projects: ProjectsType[] = [
+	{
+		name: 'zustand bookmark manager',
+		tech: ['react', 'zustand'],
+		coverBg: ZBookmark,
+		url: 'https://pratitb.github.io/zustand-bookmark-manager/',
+		github: 'https://github.com/Pratitb/zustand-bookmark-manager.git'
+	},
 	{
 		name: 'redux product store',
 		tech: ['react', 'redux'],
