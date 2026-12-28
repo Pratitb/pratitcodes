@@ -1,15 +1,5 @@
-export interface PillType {
-	label?: string;
-	getActionFn?: () => void;
-	active?: boolean;
-}
-export interface CardType {
-	screenshot?: string;
-	name?: string;
-	pills?: string[];
-	url?: string;
-	github?: string
-}
+
+
 export interface ContextType {
 	children: React.ReactNode;
 }

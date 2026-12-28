@@ -1,12 +1,8 @@
-import {
-	CustDash,
-	Crypto,
-	F1Valut,
-	ExpTrack,
-	ReduxPStore,
-	ZBookmark,
-} from './assets'
+import { CustDash, Crypto, F1Valut, ExpTrack, ReduxPStore, ZBookmark } from './assets'
 import type { ProjectsType } from './types'
+
+export const desc = `On the road from a Frontend Developer to a Junior Full Stack Developer (MERN).
+					Here I show projects using React, TypeScript, Zustand, Redux, APIs.`
 
 export const projectTypes = [
 	'react',
@@ -61,6 +57,3 @@ export const projects: ProjectsType[] = [
 	},
 
 ]
-
-export const platformDesc = `On the road from a Frontend Developer to a Junior Full Stack Developer (MERN).`
-export const platformDescExt = `Here I show projects using React, TypeScript, Zustand, Redux, APIs.`
